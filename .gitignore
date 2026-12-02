@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets and local model cache
+.streamlit/secrets.toml
+.cache/
+
+# Outputs
+skillsense_report.csv
+ranking.csv

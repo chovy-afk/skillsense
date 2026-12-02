@@ -1,0 +1,19 @@
+Data Scientist Intern - Analytics Team
+
+About the role
+We are looking for a data science intern to help us build predictive models and dashboards for business teams.
+
+Responsibilities
+- Clean and preprocess large datasets using Python and SQL.
+- Build and evaluate machine learning models for classification and forecasting.
+- Create interactive dashboards using Power BI or Tableau to share insights.
+- Deploy models as REST APIs using Docker.
+- Work with the product team to translate business problems into data questions.
+- Present findings to non-technical stakeholders in a clear manner.
+
+Requirements
+- Strong knowledge of Python, pandas and scikit-learn.
+- Good understanding of statistics and hypothesis testing.
+- Familiarity with NLP techniques such as text classification is a plus.
+- Experience with Git and cloud platforms like AWS is preferred.
+- Good communication and teamwork skills.

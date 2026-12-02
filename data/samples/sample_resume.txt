@@ -1,0 +1,21 @@
+Sample Candidate
+B.Tech, Electronics and Telecommunication Engineering
+
+Skills
+Python, SQL, Pandas, NumPy, Scikit-learn, Matplotlib, Power BI, Git, Streamlit
+
+Projects
+- Built a customer churn prediction system using ML classifiers and evaluated it with precision, recall and F1 score.
+- Performed data wrangling on a 200k row sales dataset using Pandas and SQL queries.
+- Designed an interactive sales dashboard in Power BI that tracked monthly revenue trends.
+- Developed a sentiment classifier for product reviews using TF-IDF and logistic regression.
+- Created a Flask API to serve a trained model and tested it locally.
+- Forecasted demand using ARIMA time series models on retail data.
+
+Experience
+- Data analytics intern: cleaned raw survey data and presented weekly insights to the marketing team.
+- Collaborated with a team of four students to complete a signal processing mini project.
+
+Education and Achievements
+- Completed coursework in probability, statistics and machine learning.
+- Led a college technical event with a team of 15 volunteers and gave presentations to faculty.

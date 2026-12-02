@@ -1,0 +1,35 @@
+[project]
+name = "skillsense"
+version = "1.0.0"
+description = "Meaning-based resume and job description matcher using Sentence-BERT, cosine similarity and skill extraction."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Siddhaant Pandit" },
+    { name = "Soham Bhosale" },
+    { name = "Soham Hanchate" },
+]
+keywords = ["nlp", "sentence-bert", "resume-parser", "semantic-search", "streamlit"]
+dependencies = [
+    "streamlit>=1.40",
+    "sentence-transformers>=3.0",
+    "pdfplumber>=0.11",
+    "pandas>=2.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+skillsense = "skillsense.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,75 @@
+skill,category,aliases
+python,Programming,python3
+java,Programming,
+c++,Programming,cpp
+javascript,Programming,js|ecmascript
+r programming,Programming,r language|rstudio
+matlab,Programming,
+bash,Programming,shell scripting|shell
+sql,Databases,mysql|postgresql|postgres|sqlite|t-sql
+mongodb,Databases,nosql
+redis,Databases,
+data analysis,Data & Analytics,data analytics|exploratory data analysis|eda
+data visualization,Data & Analytics,data visualisation|dashboards|dashboard|dashboarding
+data cleaning,Data & Analytics,data preprocessing|data wrangling|data preparation|preprocess
+excel,Data & Analytics,ms excel|microsoft excel|advanced excel
+power bi,Data & Analytics,powerbi
+tableau,Data & Analytics,
+statistics,Data & Analytics,statistical analysis|hypothesis testing|probability
+pandas,Data & Analytics,
+numpy,Data & Analytics,
+matplotlib,Data & Analytics,seaborn|plotly
+etl,Data & Analytics,data pipelines|data pipeline|data engineering
+a/b testing,Data & Analytics,ab testing|split testing
+machine learning,ML & AI,ml|predictive modeling|predictive modelling|predictive models|classification
+deep learning,ML & AI,neural networks|neural network|cnn|lstm
+scikit-learn,ML & AI,sklearn|scikit learn
+tensorflow,ML & AI,
+pytorch,ML & AI,torch
+keras,ML & AI,
+xgboost,ML & AI,gradient boosting|lightgbm
+computer vision,ML & AI,image processing|opencv|image classification
+time series,ML & AI,time series forecasting|forecasting|arima
+reinforcement learning,ML & AI,
+model deployment,ML & AI,mlops|model serving|ml deployment|deploy models
+feature engineering,ML & AI,
+generative ai,ML & AI,genai|gen ai|llm|llms|large language models
+nlp,NLP,natural language processing|text mining|text analytics|text classification
+spacy,NLP,
+nltk,NLP,
+transformers,NLP,bert|huggingface|hugging face
+sentiment analysis,NLP,opinion mining
+docker,Cloud & DevOps,containers|containerization|containerisation
+kubernetes,Cloud & DevOps,k8s
+aws,Cloud & DevOps,amazon web services|ec2|s3
+azure,Cloud & DevOps,microsoft azure
+gcp,Cloud & DevOps,google cloud|google cloud platform
+git,Cloud & DevOps,github|gitlab|version control
+ci/cd,Cloud & DevOps,jenkins|github actions|continuous integration
+linux,Cloud & DevOps,unix
+apache spark,Big Data,spark|pyspark
+hadoop,Big Data,hdfs|mapreduce
+kafka,Big Data,
+airflow,Big Data,
+flask,Web & APIs,
+fastapi,Web & APIs,
+django,Web & APIs,
+streamlit,Web & APIs,
+react,Web & APIs,reactjs|react.js
+html,Web & APIs,html5|css
+node.js,Web & APIs,nodejs
+rest api,Web & APIs,restful api|apis|api
+signal processing,Electronics,dsp|digital signal processing
+embedded systems,Electronics,microcontrollers|arduino|raspberry pi
+iot,Electronics,internet of things
+vhdl,Electronics,verilog|fpga
+financial modeling,Finance,financial modelling|valuation
+risk analysis,Finance,risk management|portfolio analysis|monte carlo
+quantitative analysis,Finance,quant|quantitative finance
+algorithmic trading,Finance,algo trading|backtesting
+communication,Soft Skills,presentation|presentations|presenting|stakeholder management|stakeholders
+teamwork,Soft Skills,collaboration|collaborated|team player|cross-functional
+leadership,Soft Skills,team lead|mentoring|led a
+problem solving,Soft Skills,analytical thinking|critical thinking
+agile,Soft Skills,scrum|kanban|jira
+project management,Soft Skills,
